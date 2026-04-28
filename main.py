@@ -7,7 +7,7 @@ landing_queue = []
 # Lista de módulos já pousados
 landed_list = []
 
-# Lista de espera organizada em ordem de prioridade para pouso
+# Fila de espera organizada em ordem de prioridade para pouso
 waiting_list = []
 
 # Lista de módulos em estado de alerta por nível de combustível
