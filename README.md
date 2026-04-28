@@ -36,3 +36,5 @@ Ao executar, será exibido um programa de gerenciamento de pouso de módulos, on
     - Máximo de 10 vagas
   - Verifica o nível de combustível dos módulos e prioriza o pouso dos que estão abaixo do nível seguro
   - Aloca a quantidade de módulos nas vagas disponíveis e os módulos restantes em uma fila de prioridade especial em relação aos módulos que chegarem posteriormente
+
+**Observação:** Relatório gerado com Google Colab.
